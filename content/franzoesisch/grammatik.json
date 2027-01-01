@@ -1,0 +1,990 @@
+{
+"themen": [
+{
+"id": "g6",
+"name": "passé composé mit avoir",
+"regel": "<p>So erzählst du, was passiert ist: <b>Form von avoir + Partizip</b>.</p><p class='bsp'>j'ai jou<b>é</b> · tu as jou<b>é</b> · il a jou<b>é</b><br>nous avons jou<b>é</b> · vous avez jou<b>é</b> · ils ont jou<b>é</b></p><p>Verben auf -er: Endung <b>-é</b>. Die Verneinung umschließt nur avoir: je <b>n'</b>ai <b>pas</b> joué.</p>",
+"items": [
+{
+"q": "Hier, Tom ___ un gâteau.",
+"h": "manger",
+"a": [
+"a mangé"
+],
+"w": "il a + mangé",
+"e": "partizip",
+"id": "g6-1"
+},
+{
+"q": "Nous ___ toute la soirée.",
+"h": "danser",
+"a": [
+"avons dansé"
+],
+"w": "nous avons + dansé",
+"e": "partizip",
+"id": "g6-2"
+},
+{
+"q": "Tu ___ la télé hier soir ?",
+"h": "regarder",
+"a": [
+"as regardé"
+],
+"w": "tu as + regardé",
+"e": "partizip",
+"id": "g6-3"
+},
+{
+"q": "J'___ mes clés dans la cuisine.",
+"h": "trouver",
+"a": [
+"ai trouvé"
+],
+"w": "j'ai + trouvé",
+"e": "partizip",
+"id": "g6-4"
+},
+{
+"q": "Vous ___ vos voisins à la fête ?",
+"h": "inviter",
+"a": [
+"avez invité"
+],
+"w": "vous avez + invité",
+"e": "partizip",
+"id": "g6-5"
+},
+{
+"q": "Lina et Paul ___ leur chambre.",
+"h": "ranger",
+"a": [
+"ont rangé"
+],
+"w": "ils ont + rangé",
+"e": "partizip",
+"id": "g6-6"
+},
+{
+"q": "Je ___ hier.",
+"h": "ne pas travailler",
+"a": [
+"n'ai pas travaillé"
+],
+"w": "ne … pas umschließt avoir: je n'ai pas travaillé",
+"e": "verneinung",
+"id": "g6-7"
+},
+{
+"q": "Samedi, on ___ au foot.",
+"h": "ne pas jouer",
+"a": [
+"n'a pas joué"
+],
+"w": "on n'a pas joué",
+"e": "verneinung",
+"id": "g6-8"
+},
+{
+"q": "Mon frère ___ une chanson.",
+"h": "chanter",
+"a": [
+"a chanté"
+],
+"w": "il a + chanté",
+"e": "partizip",
+"id": "g6-9"
+},
+{
+"q": "Nous ___ le film.",
+"h": "ne pas aimer",
+"a": [
+"n'avons pas aimé"
+],
+"w": "nous n'avons pas aimé",
+"e": "verneinung",
+"id": "g6-10"
+},
+{
+"q": "Tu ___ le collège à quelle heure ?",
+"h": "quitter",
+"a": [
+"as quitté"
+],
+"w": "tu as + quitté",
+"e": "partizip",
+"id": "g6-11"
+},
+{
+"q": "Les élèves ___ avec le prof.",
+"h": "parler",
+"a": [
+"ont parlé"
+],
+"w": "ils ont + parlé",
+"e": "partizip",
+"id": "g6-12"
+},
+{
+"q": "Elle ___ un cadeau pour sa mère.",
+"h": "acheter",
+"a": [
+"a acheté"
+],
+"w": "elle a + acheté",
+"e": "partizip",
+"id": "g6-13"
+}
+]
+},
+{
+"id": "g7",
+"name": "voir",
+"regel": "<p><b>voir</b> = sehen</p><p class='bsp'>je vois · tu vois · il voit<br>nous vo<b>y</b>ons · vous vo<b>y</b>ez · ils voient</p><p>Nur bei nous und vous steht ein <b>y</b>. Passé composé: j'ai <b>vu</b>.</p>",
+"verben": [
+"voir"
+],
+"items": [
+{
+"q": "D'ici, nous ___ toute la ville.",
+"h": "voir, Präsens",
+"a": [
+"voyons"
+],
+"w": "nous voyons mit y",
+"e": "verbform",
+"id": "g7-1"
+},
+{
+"q": "Ils ne ___ rien dans le noir.",
+"h": "voir, Präsens",
+"a": [
+"voient"
+],
+"w": "ils voient mit i",
+"e": "verbform",
+"id": "g7-2"
+},
+{
+"q": "Hier, j'___ un film super.",
+"h": "voir, passé composé",
+"a": [
+"ai vu"
+],
+"w": "Partizip von voir: vu",
+"e": "partizip",
+"id": "g7-3"
+},
+{
+"q": "Vous ___ le chat là-bas ?",
+"h": "voir, Präsens",
+"a": [
+"voyez"
+],
+"w": "vous voyez mit y",
+"e": "verbform",
+"id": "g7-4"
+},
+{
+"q": "Léa ___ ses copines hier.",
+"h": "ne pas voir, passé composé",
+"a": [
+"n'a pas vu"
+],
+"w": "n'a pas + vu",
+"e": "verneinung",
+"id": "g7-5"
+}
+]
+},
+{
+"id": "g9",
+"name": "devoir",
+"regel": "<p><b>devoir + Infinitiv</b> = müssen, sollen</p><p class='bsp'>je dois · tu dois · il doit<br>nous devons · vous devez · ils doi<b>v</b>ent</p><p>Passé composé: j'ai <b>dû</b> mit Akzent. Pronomen stehen vor dem Infinitiv: Je dois <b>les</b> faire.</p>",
+"verben": [
+"devoir"
+],
+"items": [
+{
+"q": "Je ___ ranger ma chambre.",
+"h": "devoir, Präsens",
+"a": [
+"dois"
+],
+"w": "je dois",
+"e": "verbform",
+"id": "g9-1"
+},
+{
+"q": "Les enfants ___ rentrer à six heures.",
+"h": "devoir, Präsens",
+"a": [
+"doivent"
+],
+"w": "ils doivent mit v",
+"e": "verbform",
+"id": "g9-2"
+},
+{
+"q": "Hier, nous ___ attendre une heure.",
+"h": "devoir, passé composé",
+"a": [
+"avons dû"
+],
+"w": "avons + dû mit Akzent",
+"e": "partizip",
+"id": "g9-3"
+},
+{
+"q": "Tes devoirs ? Tu dois ___ maintenant.",
+"h": "sie machen",
+"a": [
+"les faire"
+],
+"w": "Das Pronomen steht vor dem Infinitiv: les faire",
+"e": "stellung",
+"id": "g9-4"
+},
+{
+"q": "Vous ___ écouter le professeur.",
+"h": "devoir, Präsens",
+"a": [
+"devez"
+],
+"w": "vous devez",
+"e": "verbform",
+"id": "g9-5"
+},
+{
+"q": "Ma sœur ___ faire la cuisine hier.",
+"h": "devoir, passé composé",
+"a": [
+"a dû"
+],
+"w": "a + dû mit Akzent",
+"e": "partizip",
+"id": "g9-6"
+}
+]
+},
+{
+"id": "g8",
+"name": "Unregelmäßige Partizipien",
+"regel": "<p>Diese Partizipien musst du auswendig können:</p><p class='bsp'>être → <b>été</b> · avoir → <b>eu</b> · savoir → <b>su</b> · voir → <b>vu</b><br>dire → <b>dit</b> · écrire → <b>écrit</b> · faire → <b>fait</b><br>mettre → <b>mis</b> · prendre → <b>pris</b> · comprendre → <b>compris</b></p>",
+"items": [
+{
+"q": "J'___ peur dans le couloir.",
+"h": "avoir, passé composé",
+"a": [
+"ai eu"
+],
+"w": "Partizip von avoir: eu",
+"e": "partizip",
+"id": "g8-1"
+},
+{
+"q": "Il ___ malade lundi.",
+"h": "être, passé composé",
+"a": [
+"a été"
+],
+"w": "Partizip von être: été, Hilfsverb avoir",
+"e": "partizip",
+"id": "g8-2"
+},
+{
+"q": "Elle ___ un message à son copain.",
+"h": "écrire, passé composé",
+"a": [
+"a écrit"
+],
+"w": "Partizip von écrire: écrit",
+"e": "partizip",
+"id": "g8-3"
+},
+{
+"q": "Qu'est-ce que tu ___ dimanche ?",
+"h": "faire, passé composé",
+"a": [
+"as fait"
+],
+"w": "Partizip von faire: fait",
+"e": "partizip",
+"id": "g8-4"
+},
+{
+"q": "Nous ___ nos vestes.",
+"h": "mettre, passé composé",
+"a": [
+"avons mis"
+],
+"w": "Partizip von mettre: mis",
+"e": "partizip",
+"id": "g8-5"
+},
+{
+"q": "Hier, Emma ___ son sac.",
+"h": "ne pas prendre, passé composé",
+"a": [
+"n'a pas pris"
+],
+"w": "prendre endet auf -dre, das Partizip heißt aber pris",
+"e": "partizip",
+"id": "g8-6"
+},
+{
+"q": "Ils ___ la question.",
+"h": "comprendre, passé composé",
+"a": [
+"ont compris"
+],
+"w": "Partizip von comprendre: compris",
+"e": "partizip",
+"id": "g8-7"
+},
+{
+"q": "Vous ___ bonjour à la prof ?",
+"h": "dire, passé composé",
+"a": [
+"avez dit"
+],
+"w": "Partizip von dire: dit",
+"e": "partizip",
+"id": "g8-8"
+},
+{
+"q": "Je ___ répondre à la question.",
+"h": "ne pas savoir, passé composé",
+"a": [
+"n'ai pas su"
+],
+"w": "Partizip von savoir: su",
+"e": "partizip",
+"id": "g8-9"
+},
+{
+"q": "On ___ une bonne idée.",
+"h": "avoir, passé composé",
+"a": [
+"a eu"
+],
+"w": "Partizip von avoir: eu",
+"e": "partizip",
+"id": "g8-10"
+},
+{
+"q": "Mes parents ___ le métro.",
+"h": "prendre, passé composé",
+"a": [
+"ont pris"
+],
+"w": "Partizip von prendre: pris",
+"e": "partizip",
+"id": "g8-11"
+},
+{
+"q": "Tu ___ la table ?",
+"h": "mettre, passé composé",
+"a": [
+"as mis"
+],
+"w": "Partizip von mettre: mis",
+"e": "partizip",
+"id": "g8-12"
+}
+]
+},
+{
+"id": "g10",
+"name": "passé composé: Verben auf -dre",
+"regel": "<p>Regelmäßige Verben auf -dre: Partizip auf <b>-u</b>.</p><p class='bsp'>attendre → attend<b>u</b> · entendre → entend<b>u</b><br>perdre → perd<b>u</b> · répondre → répond<b>u</b></p><p>Achtung: prendre, comprendre, apprendre → pr<b>is</b>, compr<b>is</b>, appr<b>is</b>.</p>",
+"items": [
+{
+"q": "Nous ___ le bus dix minutes.",
+"h": "attendre, passé composé",
+"a": [
+"avons attendu"
+],
+"w": "attendre → attendu",
+"e": "partizip",
+"id": "g10-1"
+},
+{
+"q": "Tu ___ ce bruit ?",
+"h": "entendre, passé composé",
+"a": [
+"as entendu"
+],
+"w": "entendre → entendu",
+"e": "partizip",
+"id": "g10-2"
+},
+{
+"q": "Paul ___ son portable.",
+"h": "perdre, passé composé",
+"a": [
+"a perdu"
+],
+"w": "perdre → perdu",
+"e": "partizip",
+"id": "g10-3"
+},
+{
+"q": "Elles ___ à mon message.",
+"h": "ne pas répondre, passé composé",
+"a": [
+"n'ont pas répondu"
+],
+"w": "répondre → répondu, mit n'ont pas",
+"e": "verneinung",
+"id": "g10-4"
+},
+{
+"q": "J'___ une chanson en français.",
+"h": "apprendre, passé composé",
+"a": [
+"ai appris"
+],
+"w": "apprendre geht wie prendre: appris",
+"e": "partizip",
+"id": "g10-5"
+},
+{
+"q": "Vous ___ le professeur ?",
+"h": "attendre, passé composé",
+"a": [
+"avez attendu"
+],
+"w": "attendre → attendu",
+"e": "partizip",
+"id": "g10-6"
+},
+{
+"q": "On ___ le match.",
+"h": "perdre, passé composé",
+"a": [
+"a perdu"
+],
+"w": "perdre → perdu",
+"e": "partizip",
+"id": "g10-7"
+},
+{
+"q": "Je ___ le téléphone.",
+"h": "ne pas entendre, passé composé",
+"a": [
+"n'ai pas entendu"
+],
+"w": "entendre → entendu, mit n'ai pas",
+"e": "verneinung",
+"id": "g10-8"
+}
+]
+},
+{
+"id": "g11",
+"name": "ouvrir",
+"regel": "<p><b>ouvrir</b> = öffnen. Im Präsens wie ein Verb auf -er:</p><p class='bsp'>j'ouvre · tu ouvres · il ouvre<br>nous ouvrons · vous ouvrez · ils ouvrent</p><p>Passé composé: j'ai <b>ouvert</b>.</p>",
+"verben": [
+"ouvrir"
+],
+"items": [
+{
+"q": "Il fait chaud. J'___ la fenêtre.",
+"h": "ouvrir, Präsens",
+"a": [
+"ouvre"
+],
+"w": "j'ouvre, Endung wie bei -er",
+"e": "verbform",
+"id": "g11-1"
+},
+{
+"q": "Hier, Marc ___ son cadeau.",
+"h": "ouvrir, passé composé",
+"a": [
+"a ouvert"
+],
+"w": "ouvrir → ouvert",
+"e": "partizip",
+"id": "g11-2"
+},
+{
+"q": "Les filles ___ leurs livres.",
+"h": "ouvrir, Präsens",
+"a": [
+"ouvrent"
+],
+"w": "elles ouvrent",
+"e": "verbform",
+"id": "g11-3"
+},
+{
+"q": "Nous ___ la porte.",
+"h": "ne pas ouvrir, passé composé",
+"a": [
+"n'avons pas ouvert"
+],
+"w": "n'avons pas + ouvert",
+"e": "verneinung",
+"id": "g11-4"
+},
+{
+"q": "Tom, ___ la porte, s'il te plaît !",
+"h": "ouvrir, Imperativ",
+"a": [
+"ouvre"
+],
+"w": "Imperativ du-Form: ouvre, ohne s",
+"e": "verbform",
+"id": "g11-5"
+}
+]
+},
+{
+"id": "g12",
+"name": "Reflexive Verben",
+"regel": "<p>Das Pronomen passt zur Person und steht vor dem Verb:</p><p class='bsp'>je <b>me</b> lave · tu <b>te</b> laves · il <b>se</b> lave<br>nous <b>nous</b> lavons · vous <b>vous</b> lavez · ils <b>se</b> lavent</p><p>Vor Vokal: je <b>m'</b>habille. Verneint: je <b>ne me</b> lave <b>pas</b>. Mit Infinitiv: je vais <b>me</b> laver. Befehl: Lave-<b>toi</b> !</p>",
+"verben": [
+"se laver",
+"s'habiller"
+],
+"items": [
+{
+"q": "Le matin, je ___ à sept heures.",
+"h": "se lever, Präsens",
+"a": [
+"me lève"
+],
+"w": "je me lève mit è",
+"e": "reflexiv",
+"id": "g12-1"
+},
+{
+"q": "Nous ___ vite.",
+"h": "s'habiller, Präsens",
+"a": [
+"nous habillons"
+],
+"w": "Subjekt nous + Pronomen nous",
+"e": "reflexiv",
+"id": "g12-2"
+},
+{
+"q": "Il ___ .",
+"h": "ne pas se laver, Präsens",
+"a": [
+"ne se lave pas"
+],
+"w": "ne + se + Verb + pas",
+"e": "stellung",
+"id": "g12-3"
+},
+{
+"q": "Demain, tu vas ___ à six heures.",
+"h": "se réveiller",
+"a": [
+"te réveiller"
+],
+"w": "Das Pronomen steht vor dem Infinitiv und passt zu tu",
+"e": "stellung",
+"id": "g12-4"
+},
+{
+"q": "On est en retard. ___ !",
+"h": "Beeil dich: se dépêcher",
+"a": [
+"dépêche-toi"
+],
+"w": "Beim bejahten Befehl: dépêche-toi mit Bindestrich",
+"e": "stellung",
+"id": "g12-5"
+},
+{
+"q": "Ne ___ pas !",
+"h": "Beeil dich nicht: se dépêcher",
+"a": [
+"te dépêche"
+],
+"w": "Verneinter Befehl: Pronomen vor dem Verb",
+"e": "stellung",
+"id": "g12-6"
+},
+{
+"q": "Vous ___ comment ?",
+"h": "s'appeler, Präsens",
+"a": [
+"vous appelez"
+],
+"w": "vous vous appelez mit einem l",
+"e": "reflexiv",
+"id": "g12-7"
+},
+{
+"q": "Les copains ___ devant le collège.",
+"h": "se retrouver, Präsens",
+"a": [
+"se retrouvent"
+],
+"w": "ils se retrouvent",
+"e": "reflexiv",
+"id": "g12-8"
+},
+{
+"q": "Je ne vais pas ___ .",
+"h": "se changer",
+"a": [
+"me changer"
+],
+"w": "ne va(is) pas um das erste Verb, me vor dem Infinitiv",
+"e": "stellung",
+"id": "g12-9"
+},
+{
+"q": "Tu ___ à la musique ?",
+"h": "s'intéresser, Präsens",
+"a": [
+"t'intéresses"
+],
+"w": "te wird vor Vokal zu t'",
+"e": "reflexiv",
+"id": "g12-10"
+},
+{
+"q": "Ma sœur ___ à huit heures.",
+"h": "s'habiller, Präsens",
+"a": [
+"s'habille"
+],
+"w": "se wird vor stummem h zu s'",
+"e": "reflexiv",
+"id": "g12-11"
+}
+]
+},
+{
+"id": "g13",
+"name": "dormir, partir, sortir, venir",
+"regel": "<p>Im Singular fällt der letzte Buchstabe des Stamms weg:</p><p class='bsp'>je dor<b>s</b> · tu dor<b>s</b> · il dor<b>t</b><br>nous dor<b>mons</b> · vous dor<b>mez</b> · ils dor<b>ment</b></p><p>Genauso: je pars, nous partons · je sors, nous sortons.</p><p>venir: je viens · il vient · nous venons · ils vie<b>nn</b>ent.</p><p>Passé composé: j'ai dorm<b>i</b>.</p>",
+"verben": [
+"dormir",
+"partir",
+"sortir",
+"venir"
+],
+"items": [
+{
+"q": "Le bébé ___ encore.",
+"h": "dormir, Präsens",
+"a": [
+"dort"
+],
+"w": "il dort",
+"e": "verbform",
+"id": "g13-1"
+},
+{
+"q": "Nous ___ en vacances demain.",
+"h": "partir, Präsens",
+"a": [
+"partons"
+],
+"w": "nous partons",
+"e": "verbform",
+"id": "g13-2"
+},
+{
+"q": "Tu ___ avec tes copains ce soir ?",
+"h": "sortir, Präsens",
+"a": [
+"sors"
+],
+"w": "tu sors",
+"e": "verbform",
+"id": "g13-3"
+},
+{
+"q": "Mes cousins ___ samedi.",
+"h": "venir, Präsens",
+"a": [
+"viennent"
+],
+"w": "ils viennent mit nn",
+"e": "verbform",
+"id": "g13-4"
+},
+{
+"q": "Hier, j'___ dix heures.",
+"h": "dormir, passé composé",
+"a": [
+"ai dormi"
+],
+"w": "dormir → dormi",
+"e": "partizip",
+"id": "g13-5"
+},
+{
+"q": "Le train ___ à midi.",
+"h": "partir, Präsens",
+"a": [
+"part"
+],
+"w": "il part",
+"e": "verbform",
+"id": "g13-6"
+},
+{
+"q": "Vous ___ de la maison à quelle heure ?",
+"h": "sortir, Präsens",
+"a": [
+"sortez"
+],
+"w": "vous sortez",
+"e": "verbform",
+"id": "g13-7"
+},
+{
+"q": "On a fait du bruit. Il ___ .",
+"h": "ne pas dormir, passé composé",
+"a": [
+"n'a pas dormi"
+],
+"w": "n'a pas + dormi",
+"e": "verneinung",
+"id": "g13-8"
+}
+]
+},
+{
+"id": "basis",
+"name": "Grundlagen: au, jouer, Uhrzeit",
+"regel": "<p><b>à + le = au</b>, à + les = aux. Das „le“ verschwindet.</p><p class='bsp'>au gymnase · à la maison · à l'école · aux toilettes</p><p><b>jouer</b>: Sport mit <b>à</b> (jouer au foot), Instrument mit <b>de</b> (jouer de la guitare, du piano).</p><p>Uhrzeit: sept heures <b>et quart</b> · et demie · <b>moins le</b> quart.</p>",
+"items": [
+{
+"q": "Karim va ___ gymnase.",
+"h": "in die Turnhalle",
+"a": [
+"au"
+],
+"w": "à + le = au",
+"e": "au",
+"id": "basis-1"
+},
+{
+"q": "Zoé va ___ infirmerie.",
+"h": "auf die Krankenstation",
+"a": [
+"à l'"
+],
+"w": "vor Vokal: à l'",
+"e": "au",
+"id": "basis-2"
+},
+{
+"q": "Nous allons ___ cantine.",
+"h": "in die Kantine",
+"a": [
+"à la"
+],
+"w": "la cantine: à la",
+"e": "au",
+"id": "basis-3"
+},
+{
+"q": "Il est ___ toilettes.",
+"h": "auf der Toilette",
+"a": [
+"aux"
+],
+"w": "à + les = aux",
+"e": "au",
+"id": "basis-4"
+},
+{
+"q": "Elle joue ___ guitare.",
+"h": "Gitarre",
+"a": [
+"de la"
+],
+"w": "Instrument: jouer de + la",
+"e": "jouer",
+"id": "basis-5"
+},
+{
+"q": "Ils jouent ___ foot.",
+"h": "Fußball",
+"a": [
+"au"
+],
+"w": "Sport: jouer à + le = au",
+"e": "jouer",
+"id": "basis-6"
+},
+{
+"q": "Tu joues ___ piano ?",
+"h": "Klavier",
+"a": [
+"du"
+],
+"w": "Instrument: jouer de + le = du",
+"e": "jouer",
+"id": "basis-7"
+},
+{
+"q": "Nous jouons ___ cartes.",
+"h": "Karten",
+"a": [
+"aux"
+],
+"w": "Spiel: jouer à + les = aux",
+"e": "jouer",
+"id": "basis-8"
+},
+{
+"q": "07h15: Il est sept heures ___ .",
+"h": "Uhrzeit in Worten",
+"a": [
+"et quart"
+],
+"w": "et quart, ohne le",
+"e": "uhrzeit",
+"id": "basis-9"
+},
+{
+"q": "06h45: Il est sept heures ___ .",
+"h": "Uhrzeit in Worten",
+"a": [
+"moins le quart"
+],
+"w": "moins le quart, hier mit le",
+"e": "uhrzeit",
+"id": "basis-10"
+},
+{
+"q": "18h30: Il est dix-huit heures ___ .",
+"h": "Uhrzeit in Worten, nicht trente",
+"a": [
+"et demie"
+],
+"w": "et demie",
+"e": "uhrzeit",
+"id": "basis-11"
+},
+{
+"q": "14h00: ___ , Tom a un cours de maths.",
+"h": "Um … Uhr, in Worten",
+"a": [
+"à quatorze heures"
+],
+"w": "Uhrzeiten beginnen mit à",
+"e": "uhrzeit",
+"id": "basis-12"
+},
+{
+"q": "Elle regarde ___ télé.",
+"h": "Artikel",
+"a": [
+"la"
+],
+"w": "la télé ist feminin",
+"e": "artikel",
+"id": "basis-13"
+},
+{
+"q": "Je travaille ___ CDI.",
+"h": "im CDI",
+"a": [
+"au"
+],
+"w": "le CDI: à + le = au",
+"e": "au",
+"id": "basis-14"
+},
+{
+"q": "Zoé est chez ___ copain.",
+"h": "ihrem",
+"a": [
+"son"
+],
+"w": "son copain, weil copain maskulin ist",
+"e": "artikel",
+"id": "basis-15"
+}
+]
+}
+],
+"verben": {
+"voir": [
+"vois",
+"vois",
+"voit",
+"voyons",
+"voyez",
+"voient"
+],
+"devoir": [
+"dois",
+"dois",
+"doit",
+"devons",
+"devez",
+"doivent"
+],
+"ouvrir": [
+"ouvre",
+"ouvres",
+"ouvre",
+"ouvrons",
+"ouvrez",
+"ouvrent"
+],
+"dormir": [
+"dors",
+"dors",
+"dort",
+"dormons",
+"dormez",
+"dorment"
+],
+"partir": [
+"pars",
+"pars",
+"part",
+"partons",
+"partez",
+"partent"
+],
+"sortir": [
+"sors",
+"sors",
+"sort",
+"sortons",
+"sortez",
+"sortent"
+],
+"venir": [
+"viens",
+"viens",
+"vient",
+"venons",
+"venez",
+"viennent"
+],
+"se laver": [
+"me lave",
+"te laves",
+"se lave",
+"nous lavons",
+"vous lavez",
+"se lavent"
+],
+"s'habiller": [
+"m'habille",
+"t'habilles",
+"s'habille",
+"nous habillons",
+"vous habillez",
+"s'habillent"
+]
+}
+}

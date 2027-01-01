@@ -1,0 +1,28 @@
+{"hoeren":[
+{"id":"h1","text":"Ce matin, Nathan a attendu le bus avec sa sœur. Mais il a oublié son sac à la maison. Alors, il a dû téléphoner à sa mère.","fragen":[
+{"q":"Mit wem hat Nathan gewartet?","o":["mit seiner Schwester","mit seiner Mutter","mit einem Freund"],"r":0},
+{"q":"Was hat er vergessen?","o":["sein Handy","seine Tasche","seine Jacke"],"r":1},
+{"q":"Was musste er tun?","o":["nach Hause laufen","den Bus bezahlen","seine Mutter anrufen"],"r":2}]},
+{"id":"h2","text":"Samedi, Emma a invité ses copains. Ils ont mangé des pizzas et ils ont regardé un film. À dix heures, le père d'Emma a dit : Maintenant, vous devez dormir !","fragen":[
+{"q":"Wann war das Treffen?","o":["am Freitag","am Samstag","am Sonntag"],"r":1},
+{"q":"Was haben sie gemacht?","o":["einen Film geschaut","Karten gespielt","Musik gehört"],"r":0},
+{"q":"Wer schickt sie ins Bett?","o":["Emmas Mutter","Emma","Emmas Vater"],"r":2}]},
+{"id":"h3","text":"Le matin, Lucas se réveille à six heures et demie. Il se lave et il s'habille. À sept heures et quart, il mange un croissant. Puis, il part au collège.","fragen":[
+{"q":"Wann wacht Lucas auf?","o":["um 6:15 Uhr","um 6:30 Uhr","um 7:15 Uhr"],"r":1},
+{"q":"Was macht er um Viertel nach sieben?","o":["Er isst.","Er wäscht sich.","Er geht los."],"r":0},
+{"q":"Wohin geht er?","o":["zum Sport","zu einem Freund","in die Schule"],"r":2}]},
+{"id":"h4","text":"Hier soir, Léa a entendu un bruit dans la cuisine. Elle a eu peur. Elle a ouvert la porte et elle a vu... son chat ! Il a mangé le poisson.","fragen":[
+{"q":"Woher kam das Geräusch?","o":["aus der Küche","aus dem Garten","aus dem Bad"],"r":0},
+{"q":"Wie hat Léa sich gefühlt?","o":["Sie war müde.","Sie hatte Angst.","Sie war froh."],"r":1},
+{"q":"Was hat die Katze gemacht?","o":["geschlafen","die Tür geöffnet","den Fisch gefressen"],"r":2}]}],
+"lesen":[
+{"id":"l1","titel":"Un samedi à Lyon","text":"Samedi, Hugo et Jade ont visité Lyon avec leur tante. Le matin, ils ont pris le métro. Jade a adoré les petites rues, mais Hugo n'a pas aimé la promenade : il a eu mal aux pieds ! À midi, ils ont mangé dans un restaurant. Jade a pris du poisson et Hugo a pris une pizza. L'après-midi, ils ont vu un film. Le soir, Hugo a écrit un message à ses parents : « On a passé une super journée ! »","fragen":[
+{"q":"Hugo et Jade ont visité Lyon avec leurs parents.","o":["vrai","faux"],"r":1,"w":"Avec leur tante."},
+{"q":"Hugo a eu mal aux pieds.","o":["vrai","faux"],"r":0},
+{"q":"Jade a mangé une pizza.","o":["vrai","faux"],"r":1,"w":"Jade a pris du poisson."},
+{"q":"Qu'est-ce qu'ils ont fait l'après-midi ?","o":["Ils ont pris le métro.","Ils ont vu un film.","Ils ont écrit un livre."],"r":1}]},
+{"id":"l2","titel":"La journée de Max","text":"Je m'appelle Max. Le matin, je me lève à sept heures moins le quart. Ma sœur se lève plus tard et elle doit se dépêcher ! À huit heures, j'ai un cours de français. À midi et demi, je mange à la cantine avec mes copains. Après les cours, je joue au foot. Ma sœur ne joue pas au foot : elle joue de la guitare. Le soir, nous regardons la télé. À neuf heures, je dors déjà.","fragen":[
+{"q":"Max se lève à 06h45.","o":["vrai","faux"],"r":0},
+{"q":"La sœur de Max se lève avant Max.","o":["vrai","faux"],"r":1,"w":"Elle se lève plus tard."},
+{"q":"Max mange à la maison à midi.","o":["vrai","faux"],"r":1,"w":"Il mange à la cantine."},
+{"q":"Que fait la sœur de Max après les cours ?","o":["Elle joue au foot.","Elle joue de la guitare.","Elle dort."],"r":1}]}]}

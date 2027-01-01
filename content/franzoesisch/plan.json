@@ -1,0 +1,14 @@
+{"fach":"Französisch","sprache":"fr-FR","pruefung":"2027-01-14",
+"schritte":[
+{"n":1,"vok":["u2-1"],"gram":["g6"]},
+{"n":2,"vok":["u2-2"],"gram":["g7","g9"]},
+{"n":3,"vok":["u2-3"],"gram":["g8"],"hoeren":1},
+{"n":4,"vok":["u3-1"],"gram":["g10","g11"]},
+{"n":5,"vok":["u3-2"],"gram":["g12"],"lesen":1},
+{"n":6,"vok":[],"gram":[],"hoeren":1,"titel":"Mix aus allem"},
+{"n":7,"vok":["u3-3"],"gram":["g13"]},
+{"n":8,"vok":["u3-4"],"gram":["basis"],"hoeren":1},
+{"n":9,"vok":[],"gram":[],"lesen":1,"titel":"Mix aus allem"},
+{"n":10,"vok":[],"gram":[],"hoeren":1,"titel":"Mix aus allem"},
+{"n":11,"vok":[],"gram":[],"fest":1,"titel":"Großer Mix"},
+{"n":12,"vok":[],"gram":[],"fest":1,"titel":"Leichte Wiederholung"}]}
